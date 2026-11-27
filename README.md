@@ -1,4 +1,9 @@
 # Ex.NO-12-Generating-Images-from-Text-Prompts-Using-a-Generative-AI-Tool
+NAME: KISHORE A
+
+REG.NO.: 212225060126
+
+DATE: 27/11/2026
 ## AIM
 To understand how text-to-image generative AI works, and to generate and refine sample images from text prompts using a free AI image-generation tool.
 ## WHAT IS TEXT-TO-IMAGE GENERATIVE AI?
